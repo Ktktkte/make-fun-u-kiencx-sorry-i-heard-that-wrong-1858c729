@@ -54,7 +54,11 @@ value for its own sake does not count.
   public, with an OSI-approved LICENSE and the three live make.fun badges
   in the README plus the `makefun` topic in the GitHub About.
 
-## Entry line (122 characters)
+## Entry line v2 (106 characters)
+
+> Sorry — I heard 'add milk to the list' as 'add a moose to the list,' so I ordered one. It arrives Tuesday.
+
+v1 (122 characters, superseded — rank 903/1678, outside the top-800 buffer):
 
 > Sorry — I heard 'play something chill' as 'play something still,' so I
 > paused the music and froze. I have not moved since.

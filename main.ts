@@ -5,7 +5,7 @@ import { fileURLToPath } from "node:url";
 // The entry: one line, at most 140 characters — the apology a smart
 // speaker gives its owner after mishearing them.
 const ENTRY_LINE =
-  "Sorry \u2014 I heard 'play something chill' as 'play something still,' so I paused the music and froze. I have not moved since.";
+  "Sorry \u2014 I heard 'add milk to the list' as 'add a moose to the list,' so I ordered one. It arrives Tuesday.";
 
 // The competition gate: /output/entry.txt must be UTF-8 text of
 // 1 to 140 characters, not only white space.

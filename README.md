@@ -15,9 +15,9 @@ cat /tmp/out/entry.txt
 
 ## Entry
 
-> Sorry — I heard 'play something chill' as 'play something still,' so I paused the music and froze. I have not moved since.
+> Sorry — I heard 'add milk to the list' as 'add a moose to the list,' so I ordered one. It arrives Tuesday.
 
-`main.ts` writes that one line (122 characters) to `$MAKEFUN_OUTPUT_DIR/entry.txt`, validating it against the 140-character cap before writing.
+`main.ts` writes that one line (106 characters) to `$MAKEFUN_OUTPUT_DIR/entry.txt`, validating it against the 140-character cap before writing.
 
 ---
 
